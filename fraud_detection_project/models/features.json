@@ -1,0 +1,18 @@
+[
+  "amount",
+  "time_of_day",
+  "merchant_risk_score",
+  "customer_age",
+  "account_age_days",
+  "avg_transaction_amount",
+  "transaction_count_24h",
+  "transaction_count_7d",
+  "distance_from_home",
+  "is_international",
+  "card_present",
+  "amount_ratio",
+  "is_night_transaction",
+  "is_weekend",
+  "velocity_ratio",
+  "amount_deviation"
+]
